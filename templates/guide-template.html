@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="甘肃旅游出行攻略：交通、景点、美食、路线与地图导航跳转模板。">
+<title>游遍中国·甘肃篇 · China Tour Gansu</title>
+<!-- 输出顺序：①总览示意图 ②概览文字 ③交通表 ④景点卡片 ⑤美食卡片 ⑥实用提示 ⑦地图链接区 -->
+<style>
+:root{--ink:#3A2416;--red:#B3261E;--gold:#C98A2E;--cream:#FFF8EC;--line:#EAD6B8;--card:#FFFDF8}
+*{box-sizing:border-box}body{margin:0;background:#F6EBD9;color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Segoe UI",Arial,sans-serif;line-height:1.68;font-size:15px}
+.wrap{max-width:1120px;margin:0 auto;padding:22px 18px 40px}
+section{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+h2{color:var(--red2,#8C1C13);font-size:22px;margin:0 0 8px}
+.mapbox{border:1px solid var(--line);border-radius:12px;background:#FFF6E5;overflow:hidden}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.card figure{margin:0}.card img{display:block;width:100%;height:190px;object-fit:cover}
+.body{padding:14px 16px}.fields{display:grid;grid-template-columns:auto 1fr;gap:5px 10px;font-size:13.5px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:8px 10px;border-bottom:1px solid #F0E2CB;text-align:left}
+.btnrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.mbtn{font-size:12.5px;text-decoration:none;padding:5px 11px;border-radius:8px;color:#fff;font-weight:700;white-space:nowrap}
+.amap{background:#1677FF}.baidu{background:#2932E1}.tencent{background:#0E9F6E}
+.note{font-size:12.5px;color:#8A6A50;background:#FBF3E4;border-left:3px solid var(--gold);padding:7px 10px;border-radius:0 8px 8px 0;margin:8px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ① 线路总览示意图：甘肃真实轮廓打底＋手绘标注 -->
+<section id="overview">
+  <h2>① 线路总览示意图 · Route Map</h2>
+  <div class="mapbox"><!-- SVG 示意图占位：城市/景点点位、线路箭头、车站与机场标记 --></div>
+  <p class="note">示意图非导航地图；实际路线、里程与耗时以高德/百度/腾讯导航实时结果为准。</p>
+</section>
+
+<!-- ② 概览文字 -->
+<section id="summary">
+  <h2>② 区域概览 · Overview</h2>
+  <p>地理位置、推荐玩法、参考停留时长（待填）。</p>
+</section>
+
+<!-- ③ 交通表 -->
+<section id="transport">
+  <h2>③ 交通方案 · Transport</h2>
+  <div class="note">车次、票价为参考，以 12306 与客运站当日公示为准；铁路里程与公路里程分开标注。</div>
+  <table>
+    <thead><tr><th>方式</th><th>车次/线路</th><th>发到站</th><th>时间/历时</th><th>票价/里程</th><th>中转接驳</th><th>导航链接</th></tr></thead>
+    <tbody><!-- 待填行 --></tbody>
+  </table>
+</section>
+
+<!-- ④ 景点卡片 -->
+<section id="attractions">
+  <h2>④ 景点推荐 · Attractions</h2>
+  <div class="grid">
+    <article class="card">
+      <figure><img loading="lazy" alt="景点名称（中文原名）" src="assets/placeholder.jpg"></figure>
+      <div class="body">
+        <h3>景点原名</h3>
+        <dl class="fields">
+          <dt>资质</dt><dd>5A/4A、文保、世遗（待填）</dd>
+          <dt>时长</dt><dd>（待填）</dd>
+          <dt>门票</dt><dd>参考价（待填），以官方为准</dd>
+          <dt>预约/限流</dt><dd>（待填）</dd>
+          <dt>最佳季节</dt><dd>（待填）</dd>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ⑤ 美食卡片 -->
+<section id="foods">
+  <h2>⑤ 美食推荐 · Food</h2>
+  <div class="grid">
+    <article class="card">
+      <figure><img loading="lazy" alt="美食名称（中文原名）" src="assets/placeholder.jpg"></figure>
+      <div class="body">
+        <h3>美食原名</h3>
+        <dl class="fields">
+          <dt>口味</dt><dd>（待填）</dd>
+          <dt>人均</dt><dd>（待填）</dd>
+          <dt>老店/街区</dt><dd>（参考地址，待填）</dd>
+          <dt>民俗提示</dt><dd>（待填）</dd>
+        </dl>
+        <div class="btnrow">
+          <a class="mbtn amap" target="_blank" rel="noopener" href="#">高德·Amap</a>
+          <a class="mbtn baidu" target="_blank" rel="noopener" href="#">百度·Baidu</a>
+          <a class="mbtn tencent" target="_blank" rel="noopener" href="#">腾讯·Tencent</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ⑥ 实用提示 -->
+<section id="tips">
+  <h2>⑥ 实用提示 · Tips</h2>
+  <div class="note">季节气候、住宿、预算分项、民俗禁忌、证件与补给提示（待填）。</div>
+</section>
+
+<!-- ⑦ 地图链接区 -->
+<section id="maps">
+  <h2>⑦ 地图导航 · Map Links</h2>
+  <div class="btnrow">
+    <a class="mbtn amap" target="_blank" rel="noopener" href="#">高德导航（默认）</a>
+    <a class="mbtn baidu" target="_blank" rel="noopener" href="#">百度地图（备选）</a>
+    <a class="mbtn tencent" target="_blank" rel="noopener" href="#">腾讯地图（备选）</a>
+  </div>
+  <p class="note">本页仅提供信息与导航入口，不代购票、不代预订；图片仅供参考，版权归原作者。</p>
+</section>
+
+</div>
+</body>
+</html>
