@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "note": "图片素材清单：图片位于 assets/ 目录，file 为文件名；来源、作者与授权须如实登记；图片仅供旅行参考，版权归原作者。",
+  "photos": [
+    {
+      "file": "placeholder.jpg",
+      "subject": "占位图",
+      "subject_type": "placeholder",
+      "source_url": "",
+      "author": "",
+      "license": "待补充",
+      "alt_zh": "占位图，待替换为实景图"
+    }
+  ]
+}
